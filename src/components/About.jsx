@@ -12,7 +12,7 @@ function About() {
     return (
         <section
             id="about"
-            className="relative min-h-screen flex items-center px-6 py-24 overflow-hidden"
+            className="relative min-h-screen flex items-center px-6 py-24 overflow-x-clip overflow-y-visible"
         >
             <div className="w-full max-w-[1050px] mx-auto grid grid-cols-1 md:grid-cols-2 items-center gap-12">
 
@@ -82,10 +82,10 @@ function About() {
                 <div className="relative flex justify-center items-center">
 
                     {/* Cyan glow */}
-                    <div className="absolute w-80 h-80 bg-cyan-300/50 rounded-full blur-[120px]"></div>
+                    <div className="absolute w-80 h-80 bg-cyan-300/50 rounded-full blur-[130px]"></div>
 
                     {/* Purple glow */}
-                    <div className="absolute w-80 h-80 bg-purple-600/70 rounded-full blur-[120px] translate-x-20"></div>
+                    <div className="absolute w-80 h-80 bg-purple-600/80 rounded-full blur-[130px] translate-x-20"></div>
 
                     <img
                         src={rasim3}

@@ -233,7 +233,7 @@ function Contact() {
                     {/*  */}
                     <div className="h-full flex flex-col gap-5 bg-slate-900/70 border-3 border-sky-300/30 rounded-2xl px-6 py-4 md:p-8">
 
-                        <div className="flex items-center gap-4 p-4  rounded-xl bg-slate-800/80 border border-sky-400/10">
+                        <a href="mailto:otamurodovr81@gmail.com" className="flex items-center gap-4 p-4  rounded-xl bg-slate-800/80 border border-sky-400/10 cursor-pointer hover:border-sky-400/60  hover:border-2 transition">
 
                             <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-sky-500/10 text-sky-400">
                                 <Mail size={25} />
@@ -249,10 +249,10 @@ function Contact() {
                                 </p>
                             </div>
 
-                        </div>
+                        </a>
 
                         {/* Telegram */}
-                        <div className="flex items-center gap-4 p-4  rounded-xl bg-slate-800/80 border border-sky-400/10">
+                        <a href="https://t.me/@ravshan0824" className="flex items-center gap-4 p-4  rounded-xl bg-slate-800/80 border border-sky-400/10 cursor-pointer hover:border-sky-400/60  hover:border-2 transition">
 
                             <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-sky-500/10 text-sky-400">
                                 <FaTelegram size={25} />
@@ -268,10 +268,10 @@ function Contact() {
                                 </p>
                             </div>
 
-                        </div>
+                        </a>
 
                         {/* Telefon raqam */}
-                        <div className="flex items-center gap-4 p-4  rounded-xl bg-slate-800/80">
+                        <a href="tel:+998901234567" className="flex items-center gap-4 p-4  rounded-xl bg-slate-800/80 border border-sky-400/10  cursor-pointer hover:border-sky-400/60  hover:border-2 transition">
                             
                             <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-sky-500/10 text-sky-400">
                                 <Phone size={25} />
@@ -286,7 +286,7 @@ function Contact() {
                                     998+ 91 571 51 19
                                 </p>
                             </div>
-                        </div>
+                        </a>
 
                         {/* loqatsiya */}
                         <div className="flex items-center gap-4 p-4 rounded-xl bg-slate-800/80">

@@ -14,7 +14,7 @@ const translations = {
 }
 
 export function LanguageProvider({ children }) {
-    const [language, setLanguage] = useState("uz");
+    const [language, setLanguage] = useState("en");
     
     const t = translations[language];
 

@@ -35,7 +35,7 @@ function Project() {
                 </motion.div>
 
                 {/* Project cards */}
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div className=" grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
 
                     {cardProject.map((project, index) => (
                         <motion.div
@@ -49,7 +49,7 @@ function Project() {
                                 ease: "easeOut",
                             }}
                             whileHover={{ y: -8 }}
-                            className="group overflow-hidden rounded-2xl border border-sky-400/20 bg-slate-900/70 hover:border-sky-400/20 hover:shadow-[0_0_30px_rgba(56,189,248,0.12)] transition-colors duration-300"
+                            className="  group overflow-hidden rounded-2xl border-2 border-sky-400/80 bg-slate-900 hover:border-sky-400/20 hover:shadow-[0_0_30px_rgba(56,189,248,0.12)] transition-colors duration-300"
                         >
 
                             {/* Project image */}
