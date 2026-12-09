@@ -252,7 +252,7 @@ function Contact() {
                         </a>
 
                         {/* Telegram */}
-                        <a href="https://t.me/@ravshan0824" className="flex items-center gap-4 p-4  rounded-xl bg-slate-800/80 border border-sky-400/10 cursor-pointer hover:border-sky-400/60  hover:border-2 transition">
+                        <a href="https://t.me/ravshan0824" className="flex items-center gap-4 p-4  rounded-xl bg-slate-800/80 border border-sky-400/10 cursor-pointer hover:border-sky-400/60  hover:border-2 transition">
 
                             <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-sky-500/10 text-sky-400">
                                 <FaTelegram size={25} />
@@ -271,7 +271,7 @@ function Contact() {
                         </a>
 
                         {/* Telefon raqam */}
-                        <a href="tel:+998901234567" className="flex items-center gap-4 p-4  rounded-xl bg-slate-800/80 border border-sky-400/10  cursor-pointer hover:border-sky-400/60  hover:border-2 transition">
+                        <a href="tel:+998915715119" className="flex items-center gap-4 p-4  rounded-xl bg-slate-800/80 border border-sky-400/10  cursor-pointer hover:border-sky-400/60  hover:border-2 transition">
                             
                             <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-sky-500/10 text-sky-400">
                                 <Phone size={25} />
