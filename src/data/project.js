@@ -1,13 +1,14 @@
+import cukurBurger from "../assets/cukurburger1.png";
 
 const projects = [
   {
     id: 1,
     name: "Menyu sayt ",
-    image: "https://blogimg.koder.ai/019b7caf-0228-7d6a-8190-900e7b79acff/blog/019b5a09-cc61-77a6-8a11-bb83e31ac307/sa31ze5r.webp",
-    technologies: ["React", "TypeScript", "Tailwind CSS"],
-    demo: "#",
+    image: cukurBurger,
+    technologies: ["React", "TypeScript", "JavaScript"],
+    demo: "https://cukurburger.vercel.app",
     github: "#",
-    descriptionKey: "chorva va uy hoyvonlaringgizni tez va ishonchli soting yoki sotib oling chorvago",
+    descriptionKey: "CukurBurger nomli fas Food kafe",
   },
   {
     id: 2,
